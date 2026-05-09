@@ -1,0 +1,7 @@
+langchain
+langgraph
+faiss-cpu
+sentence-transformers
+python-dotenv
+groq
+numpy
